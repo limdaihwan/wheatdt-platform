@@ -41,6 +41,13 @@ blocks = [1, 2, 3, 4]
 irr_trts = ["FULL", "DEFICIT", "RAINFED"]
 cultivars = ["CV_A", "CV_B"]
 soil_hyd = {"clay loam": dict(fc=36.0, wp=18.0), "loam": dict(fc=30.0, wp=12.0)}
+# Sensitivity settings (defaults reproduce the published seasons exactly)
+import json as _json
+if os.environ.get("WDT_SOIL_HYD"):          # e.g. {"clay loam": [38, 18], "loam": [28, 12]}
+    soil_hyd = {k: dict(fc=float(v[0]), wp=float(v[1])) for k, v in _json.loads(os.environ["WDT_SOIL_HYD"]).items()}
+PLOT_RE_SD = float(os.environ.get("WDT_PLOT_RE_SD", "0.035"))      # SD of the plot effect on water demand and growth
+PLOT_SOIL_SD = float(os.environ.get("WDT_PLOT_SOIL_SD", "0"))       # SD of plot-level deviations of FC and WP, % vol.
+_rng_soil = np.random.default_rng(SEED + 777)
 block_mult = {1: 1.04, 2: 1.015, 3: 0.98, 4: 0.965}  # 반복(블록) 효과 (생산성 배수)
 
 plots, truth_plot = [], []
@@ -50,7 +57,7 @@ for b in blocks:
         for cv in cultivars:
             pid = f"P{pidx:02d}"
             soil = "clay loam" if b in (1, 2) else "loam"
-            plot_re = float(rng.normal(0, 0.035))  # 포장 랜덤효과
+            plot_re = float(rng.normal(0, PLOT_RE_SD))  # 포장 랜덤효과
             plots.append(dict(
                 plot_id=pid, block=b, irrigation_trt=irr, cultivar=cv,
                 plot_area=round(float(rng.uniform(12, 18)), 1),
@@ -181,6 +188,8 @@ for _, p in df_plots.iterrows():
     pid, cv = p.plot_id, p.cultivar
     hyd = soil_hyd[p.soil_texture]
     fc_v, wp_v = hyd["fc"], hyd["wp"]
+    if PLOT_SOIL_SD > 0:                    # true plot soil differs from the class values stored in the DT
+        fc_v += float(_rng_soil.normal(0, PLOT_SOIL_SD)); wp_v += float(_rng_soil.normal(0, PLOT_SOIL_SD))
     pm = float(df_truth.loc[df_truth.plot_id == pid, "prod_mult"].iloc[0])
     sg = stage_gdd[pid]
     cover_max = min(0.96, (0.95 if cv == "CV_A" else 0.92) * pm)
