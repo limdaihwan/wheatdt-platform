@@ -7,10 +7,11 @@ import os, sys, json, warnings, itertools, time
 os.environ.setdefault("MPLBACKEND", "Agg")
 warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd
-import saqc
-from saqc import SaQC
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from wheatdt._compat import load_saqc
+SaQC = load_saqc()
 
-BENCH = "/home/claude/bench"
+BENCH = os.environ.get("WHEATDT_BENCH", "/home/claude/bench")
 HYD = {"clay loam": (36.0, 18.0), "loam": (30.0, 12.0)}
 TUNE = [1, 2, 3, 4, 5]
 TEST = list(range(101, 121))

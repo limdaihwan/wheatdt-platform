@@ -1,0 +1,17 @@
+{
+ "treatment only|SaQC DFN": 0.5,
+ "none|SaQC DFN": 3.0,
+ "none|Level shift": 1.5,
+ "soil only|Level shift": 8.0,
+ "none|Peer trend": 0.2,
+ "soil only|Peer trend": 1.0,
+ "soil only|SaQC DFN": 1.0,
+ "treatment only|Level shift": 2.0,
+ "soil x treatment|Level shift": 2.0,
+ "treatment + soil normalisation|Level shift": 12.0,
+ "treatment only|Peer trend": 0.2,
+ "soil x treatment|Peer trend": 0.15,
+ "treatment + soil normalisation|Peer trend": 0.75,
+ "treatment + soil normalisation|SaQC DFN": 3.0,
+ "soil x treatment|SaQC DFN": 0.5
+}

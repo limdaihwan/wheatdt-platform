@@ -7,9 +7,9 @@ import os, sys, json, warnings
 warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd
 import bench as B
-from saqc import SaQC
+SaQC = B.SaQC
 
-TP = json.load(open(f"{B.BENCH}/tuned_params.json"))
+TP = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tuned_params.json")))
 SPREAD = TP["drift"]["SaQC drift-from-norm"]; SLOPE = TP["drift"]["Proposed"]
 ALL = B.TUNE + B.TEST
 

@@ -1,0 +1,1973 @@
+{
+ "spike": {
+  "Hampel filter": {
+   "precision": 0.929,
+   "recall": 0.914,
+   "f1": {
+    "mean": 0.921,
+    "sd": 0.011,
+    "ci": [
+     0.916,
+     0.926
+    ]
+   }
+  },
+  "Proposed": {
+   "precision": 0.963,
+   "recall": 0.994,
+   "f1": {
+    "mean": 0.978,
+    "sd": 0.004,
+    "ci": [
+     0.976,
+     0.98
+    ]
+   }
+  },
+  "Range check": {
+   "precision": 0.981,
+   "recall": 0.487,
+   "f1": {
+    "mean": 0.65,
+    "sd": 0.036,
+    "ci": [
+     0.634,
+     0.665
+    ]
+   }
+  },
+  "SaQC (range + offset)": {
+   "precision": 0.999,
+   "recall": 0.955,
+   "f1": {
+    "mean": 0.976,
+    "sd": 0.006,
+    "ci": [
+     0.974,
+     0.979
+    ]
+   }
+  }
+ },
+ "drift": {
+  "Peer trend, no gating": {
+   "precision": 0.405,
+   "recall": 0.902,
+   "f1": {
+    "mean": 0.536,
+    "sd": 0.2,
+    "ci": [
+     0.454,
+     0.622
+    ]
+   },
+   "fa": {
+    "mean": 8.3,
+    "sd": 6.383,
+    "ci": [
+     6.05,
+     11.45
+    ]
+   },
+   "event_recall": 0.95,
+   "delay": 0.66
+  },
+  "Proposed": {
+   "precision": 0.726,
+   "recall": 0.614,
+   "f1": {
+    "mean": 0.645,
+    "sd": 0.24,
+    "ci": [
+     0.54,
+     0.743
+    ]
+   },
+   "fa": {
+    "mean": 2.05,
+    "sd": 2.625,
+    "ci": [
+     1.0,
+     3.2
+    ]
+   },
+   "event_recall": 0.883,
+   "delay": 1.24
+  },
+  "SaQC drift-from-norm": {
+   "precision": 0.918,
+   "recall": 0.828,
+   "f1": {
+    "mean": 0.862,
+    "sd": 0.097,
+    "ci": [
+     0.817,
+     0.898
+    ]
+   },
+   "fa": {
+    "mean": 1.2,
+    "sd": 0.894,
+    "ci": [
+     0.85,
+     1.6
+    ]
+   },
+   "event_recall": 0.983,
+   "delay": 2.19
+  },
+  "SaQC drift-from-norm, all plots": {
+   "precision": 0.002,
+   "recall": 0.005,
+   "f1": {
+    "mean": 0.003,
+    "sd": 0.015,
+    "ci": [
+     0.0,
+     0.01
+    ]
+   },
+   "fa": {
+    "mean": 9.0,
+    "sd": 7.152,
+    "ci": [
+     6.0,
+     12.0
+    ]
+   },
+   "event_recall": 0.017,
+   "delay": 0.0
+  },
+  "Single-series trend": {
+   "precision": 0.012,
+   "recall": 0.269,
+   "f1": {
+    "mean": 0.023,
+    "sd": 0.02,
+    "ci": [
+     0.015,
+     0.032
+    ]
+   },
+   "fa": {
+    "mean": 82.45,
+    "sd": 26.58,
+    "ci": [
+     71.3,
+     94.0
+    ]
+   },
+   "event_recall": 0.65,
+   "delay": 7.83
+  }
+ },
+ "e1": {
+  "none|Level shift": {
+   "f1": {
+    "mean": 0.043,
+    "sd": 0.013,
+    "ci": [
+     0.037,
+     0.048
+    ]
+   },
+   "fa": {
+    "mean": 138.8,
+    "sd": 15.959,
+    "ci": [
+     132.25,
+     145.85
+    ]
+   },
+   "event_recall": 1.0,
+   "precision": 0.022,
+   "recall": 0.663
+  },
+  "none|Peer trend": {
+   "f1": {
+    "mean": 0.07,
+    "sd": 0.041,
+    "ci": [
+     0.052,
+     0.087
+    ]
+   },
+   "fa": {
+    "mean": 44.7,
+    "sd": 14.143,
+    "ci": [
+     38.7,
+     50.751
+    ]
+   },
+   "event_recall": 0.65,
+   "precision": 0.038,
+   "recall": 0.425
+  },
+  "none|SaQC DFN": {
+   "f1": {
+    "mean": 0.003,
+    "sd": 0.015,
+    "ci": [
+     0.0,
+     0.01
+    ]
+   },
+   "fa": {
+    "mean": 9.0,
+    "sd": 7.152,
+    "ci": [
+     6.0,
+     12.05
+    ]
+   },
+   "event_recall": 0.017,
+   "precision": 0.002,
+   "recall": 0.005
+  },
+  "soil only|Level shift": {
+   "f1": {
+    "mean": 0.062,
+    "sd": 0.018,
+    "ci": [
+     0.054,
+     0.07
+    ]
+   },
+   "fa": {
+    "mean": 90.45,
+    "sd": 16.385,
+    "ci": [
+     83.95,
+     98.1
+    ]
+   },
+   "event_recall": 1.0,
+   "precision": 0.032,
+   "recall": 0.675
+  },
+  "soil only|Peer trend": {
+   "f1": {
+    "mean": 0.121,
+    "sd": 0.086,
+    "ci": [
+     0.088,
+     0.162
+    ]
+   },
+   "fa": {
+    "mean": 31.7,
+    "sd": 10.756,
+    "ci": [
+     27.1,
+     36.25
+    ]
+   },
+   "event_recall": 0.75,
+   "precision": 0.071,
+   "recall": 0.483
+  },
+  "soil only|SaQC DFN": {
+   "f1": {
+    "mean": 0.151,
+    "sd": 0.074,
+    "ci": [
+     0.119,
+     0.183
+    ]
+   },
+   "fa": {
+    "mean": 22.05,
+    "sd": 7.067,
+    "ci": [
+     19.25,
+     25.25
+    ]
+   },
+   "event_recall": 0.733,
+   "precision": 0.086,
+   "recall": 0.633
+  },
+  "soil x treatment|Level shift": {
+   "f1": {
+    "mean": 0.496,
+    "sd": 0.099,
+    "ci": [
+     0.453,
+     0.537
+    ]
+   },
+   "fa": {
+    "mean": 7.2,
+    "sd": 4.561,
+    "ci": [
+     5.25,
+     9.2
+    ]
+   },
+   "event_recall": 0.933,
+   "precision": 0.53,
+   "recall": 0.49
+  },
+  "soil x treatment|Peer trend": {
+   "f1": {
+    "mean": 0.645,
+    "sd": 0.24,
+    "ci": [
+     0.543,
+     0.744
+    ]
+   },
+   "fa": {
+    "mean": 2.05,
+    "sd": 2.625,
+    "ci": [
+     1.0,
+     3.25
+    ]
+   },
+   "event_recall": 0.883,
+   "precision": 0.726,
+   "recall": 0.614
+  },
+  "soil x treatment|SaQC DFN": {
+   "f1": {
+    "mean": 0.862,
+    "sd": 0.097,
+    "ci": [
+     0.816,
+     0.898
+    ]
+   },
+   "fa": {
+    "mean": 1.2,
+    "sd": 0.894,
+    "ci": [
+     0.85,
+     1.6
+    ]
+   },
+   "event_recall": 0.983,
+   "precision": 0.918,
+   "recall": 0.828
+  },
+  "treatment + soil normalisation|Level shift": {
+   "f1": {
+    "mean": 0.525,
+    "sd": 0.085,
+    "ci": [
+     0.488,
+     0.561
+    ]
+   },
+   "fa": {
+    "mean": 3.55,
+    "sd": 2.544,
+    "ci": [
+     2.5,
+     4.65
+    ]
+   },
+   "event_recall": 0.9,
+   "precision": 0.687,
+   "recall": 0.453
+  },
+  "treatment + soil normalisation|Peer trend": {
+   "f1": {
+    "mean": 0.658,
+    "sd": 0.225,
+    "ci": [
+     0.564,
+     0.754
+    ]
+   },
+   "fa": {
+    "mean": 2.65,
+    "sd": 3.438,
+    "ci": [
+     1.25,
+     4.25
+    ]
+   },
+   "event_recall": 0.883,
+   "precision": 0.741,
+   "recall": 0.641
+  },
+  "treatment + soil normalisation|SaQC DFN": {
+   "f1": {
+    "mean": 0.899,
+    "sd": 0.044,
+    "ci": [
+     0.881,
+     0.917
+    ]
+   },
+   "fa": {
+    "mean": 0.85,
+    "sd": 0.813,
+    "ci": [
+     0.5,
+     1.2
+    ]
+   },
+   "event_recall": 0.983,
+   "precision": 0.963,
+   "recall": 0.849
+  },
+  "treatment only|Level shift": {
+   "f1": {
+    "mean": 0.329,
+    "sd": 0.097,
+    "ci": [
+     0.29,
+     0.372
+    ]
+   },
+   "fa": {
+    "mean": 14.15,
+    "sd": 7.673,
+    "ci": [
+     10.9,
+     17.45
+    ]
+   },
+   "event_recall": 0.917,
+   "precision": 0.28,
+   "recall": 0.485
+  },
+  "treatment only|Peer trend": {
+   "f1": {
+    "mean": 0.376,
+    "sd": 0.182,
+    "ci": [
+     0.301,
+     0.456
+    ]
+   },
+   "fa": {
+    "mean": 5.25,
+    "sd": 3.823,
+    "ci": [
+     3.75,
+     6.95
+    ]
+   },
+   "event_recall": 0.717,
+   "precision": 0.409,
+   "recall": 0.494
+  },
+  "treatment only|SaQC DFN": {
+   "f1": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "fa": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "event_recall": 0.0,
+   "precision": 0.0,
+   "recall": 0.0
+  }
+ },
+ "e1_params": {
+  "treatment only|SaQC DFN": 0.5,
+  "none|SaQC DFN": 3.0,
+  "none|Level shift": 1.5,
+  "soil only|Level shift": 8.0,
+  "none|Peer trend": 0.2,
+  "soil only|Peer trend": 1.0,
+  "soil only|SaQC DFN": 1.0,
+  "treatment only|Level shift": 2.0,
+  "soil x treatment|Level shift": 2.0,
+  "treatment + soil normalisation|Level shift": 12.0,
+  "treatment only|Peer trend": 0.2,
+  "soil x treatment|Peer trend": 0.15,
+  "treatment + soil normalisation|Peer trend": 0.75,
+  "treatment + soil normalisation|SaQC DFN": 3.0,
+  "soil x treatment|SaQC DFN": 0.5
+ },
+ "e1_range_over_detectors": {
+  "none": 0.067,
+  "soil only": 0.089,
+  "soil x treatment": 0.367,
+  "treatment + soil normalisation": 0.374,
+  "treatment only": 0.376
+ },
+ "e1_range_over_levels": {
+  "Level shift": 0.482,
+  "Peer trend": 0.588,
+  "SaQC DFN": 0.899
+ },
+ "grouping_peer": {
+  "all plots (24)": {
+   "mean": 0.075,
+   "sd": 0.036,
+   "ci": [
+    0.059,
+    0.09
+   ]
+  },
+  "block, mixed treatments (6)": {
+   "mean": 0.129,
+   "sd": 0.073,
+   "ci": [
+    0.1,
+    0.162
+   ]
+  },
+  "random (4)": {
+   "mean": 0.115,
+   "sd": 0.053,
+   "ci": [
+    0.093,
+    0.138
+   ]
+  },
+  "soil x treatment (4)": {
+   "mean": 0.65,
+   "sd": 0.243,
+   "ci": [
+    0.547,
+    0.752
+   ]
+  },
+  "treatment (8)": {
+   "mean": 0.391,
+   "sd": 0.171,
+   "ci": [
+    0.321,
+    0.465
+   ]
+  },
+  "treatment x cultivar (4)": {
+   "mean": 0.516,
+   "sd": 0.173,
+   "ci": [
+    0.442,
+    0.588
+   ]
+  },
+  "treatment, size 2": {
+   "mean": 0.497,
+   "sd": 0.134,
+   "ci": [
+    0.437,
+    0.552
+   ]
+  },
+  "treatment, size 3": {
+   "mean": 0.492,
+   "sd": 0.177,
+   "ci": [
+    0.414,
+    0.563
+   ]
+  },
+  "treatment, size 4": {
+   "mean": 0.464,
+   "sd": 0.204,
+   "ci": [
+    0.378,
+    0.548
+   ]
+  },
+  "treatment, size 8": {
+   "mean": 0.391,
+   "sd": 0.171,
+   "ci": [
+    0.322,
+    0.468
+   ]
+  }
+ },
+ "grouping_dfn_raw": {
+  "all plots (24)": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "block, mixed treatments (6)": {
+   "mean": 0.117,
+   "sd": 0.053,
+   "ci": [
+    0.094,
+    0.138
+   ]
+  },
+  "random (4)": {
+   "mean": 0.025,
+   "sd": 0.034,
+   "ci": [
+    0.011,
+    0.04
+   ]
+  },
+  "soil x treatment (4)": {
+   "mean": 0.862,
+   "sd": 0.097,
+   "ci": [
+    0.817,
+    0.897
+   ]
+  },
+  "treatment (8)": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "treatment x cultivar (4)": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "treatment, size 2": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "treatment, size 3": {
+   "mean": 0.029,
+   "sd": 0.026,
+   "ci": [
+    0.018,
+    0.041
+   ]
+  },
+  "treatment, size 4": {
+   "mean": 0.013,
+   "sd": 0.025,
+   "ci": [
+    0.004,
+    0.025
+   ]
+  },
+  "treatment, size 8": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "grouping_dfn_norm": {
+  "all plots (24)": {
+   "mean": 0.151,
+   "sd": 0.074,
+   "ci": [
+    0.119,
+    0.182
+   ]
+  },
+  "block, mixed treatments (6)": {
+   "mean": 0.176,
+   "sd": 0.095,
+   "ci": [
+    0.134,
+    0.215
+   ]
+  },
+  "random (4)": {
+   "mean": 0.19,
+   "sd": 0.146,
+   "ci": [
+    0.131,
+    0.255
+   ]
+  },
+  "soil x treatment (4)": {
+   "mean": 0.872,
+   "sd": 0.094,
+   "ci": [
+    0.827,
+    0.906
+   ]
+  },
+  "treatment (8)": {
+   "mean": 0.899,
+   "sd": 0.044,
+   "ci": [
+    0.88,
+    0.918
+   ]
+  },
+  "treatment x cultivar (4)": {
+   "mean": 0.855,
+   "sd": 0.112,
+   "ci": [
+    0.801,
+    0.897
+   ]
+  }
+ },
+ "rob_drift": {
+  "baseline|Proposed peer trend + gate": {
+   "mean": 0.696,
+   "sd": 0.166,
+   "ci": [
+    0.623,
+    0.768
+   ]
+  },
+  "baseline|SaQC DFN, all plots": {
+   "mean": 0.01,
+   "sd": 0.029,
+   "ci": [
+    0.0,
+    0.024
+   ]
+  },
+  "baseline|SaQC DFN, trial groups": {
+   "mean": 0.849,
+   "sd": 0.127,
+   "ci": [
+    0.789,
+    0.896
+   ]
+  },
+  "baseline|Single-series trend": {
+   "mean": 0.025,
+   "sd": 0.017,
+   "ci": [
+    0.018,
+    0.032
+   ]
+  },
+  "noise x2|Proposed peer trend + gate": {
+   "mean": 0.636,
+   "sd": 0.212,
+   "ci": [
+    0.544,
+    0.725
+   ]
+  },
+  "noise x2|SaQC DFN, all plots": {
+   "mean": 0.017,
+   "sd": 0.048,
+   "ci": [
+    0.0,
+    0.042
+   ]
+  },
+  "noise x2|SaQC DFN, trial groups": {
+   "mean": 0.85,
+   "sd": 0.116,
+   "ci": [
+    0.796,
+    0.898
+   ]
+  },
+  "noise x2|Single-series trend": {
+   "mean": 0.02,
+   "sd": 0.017,
+   "ci": [
+    0.013,
+    0.028
+   ]
+  },
+  "small drift (0.08-0.20)|Proposed peer trend + gate": {
+   "mean": 0.4,
+   "sd": 0.234,
+   "ci": [
+    0.299,
+    0.496
+   ]
+  },
+  "small drift (0.08-0.20)|SaQC DFN, all plots": {
+   "mean": 0.001,
+   "sd": 0.006,
+   "ci": [
+    0.0,
+    0.004
+   ]
+  },
+  "small drift (0.08-0.20)|SaQC DFN, trial groups": {
+   "mean": 0.779,
+   "sd": 0.099,
+   "ci": [
+    0.735,
+    0.819
+   ]
+  },
+  "small drift (0.08-0.20)|Single-series trend": {
+   "mean": 0.015,
+   "sd": 0.015,
+   "ci": [
+    0.009,
+    0.021
+   ]
+  },
+  "spikes x3.3 (p = 0.01)|Proposed peer trend + gate": {
+   "mean": 0.688,
+   "sd": 0.166,
+   "ci": [
+    0.614,
+    0.758
+   ]
+  },
+  "spikes x3.3 (p = 0.01)|SaQC DFN, all plots": {
+   "mean": 0.01,
+   "sd": 0.029,
+   "ci": [
+    0.0,
+    0.024
+   ]
+  },
+  "spikes x3.3 (p = 0.01)|SaQC DFN, trial groups": {
+   "mean": 0.839,
+   "sd": 0.135,
+   "ci": [
+    0.775,
+    0.89
+   ]
+  },
+  "spikes x3.3 (p = 0.01)|Single-series trend": {
+   "mean": 0.024,
+   "sd": 0.017,
+   "ci": [
+    0.017,
+    0.032
+   ]
+  },
+  "two drifts in one group|Proposed peer trend + gate": {
+   "mean": 0.499,
+   "sd": 0.276,
+   "ci": [
+    0.381,
+    0.619
+   ]
+  },
+  "two drifts in one group|SaQC DFN, all plots": {
+   "mean": 0.011,
+   "sd": 0.049,
+   "ci": [
+    0.0,
+    0.033
+   ]
+  },
+  "two drifts in one group|SaQC DFN, trial groups": {
+   "mean": 0.401,
+   "sd": 0.139,
+   "ci": [
+    0.339,
+    0.457
+   ]
+  },
+  "two drifts in one group|Single-series trend": {
+   "mean": 0.029,
+   "sd": 0.032,
+   "ci": [
+    0.017,
+    0.043
+   ]
+  }
+ },
+ "rob_drift_fa": {
+  "baseline|Proposed peer trend + gate": 2.15,
+  "baseline|SaQC DFN, all plots": 8.6,
+  "baseline|SaQC DFN, trial groups": 1.1,
+  "baseline|Single-series trend": 81.95,
+  "noise x2|Proposed peer trend + gate": 2.25,
+  "noise x2|SaQC DFN, all plots": 9.1,
+  "noise x2|SaQC DFN, trial groups": 0.95,
+  "noise x2|Single-series trend": 82.65,
+  "small drift (0.08-0.20)|Proposed peer trend + gate": 2.1,
+  "small drift (0.08-0.20)|SaQC DFN, all plots": 5.7,
+  "small drift (0.08-0.20)|SaQC DFN, trial groups": 0.75,
+  "small drift (0.08-0.20)|Single-series trend": 81.75,
+  "spikes x3.3 (p = 0.01)|Proposed peer trend + gate": 2.1,
+  "spikes x3.3 (p = 0.01)|SaQC DFN, all plots": 8.2,
+  "spikes x3.3 (p = 0.01)|SaQC DFN, trial groups": 1.25,
+  "spikes x3.3 (p = 0.01)|Single-series trend": 82.1,
+  "two drifts in one group|Proposed peer trend + gate": 3.5,
+  "two drifts in one group|SaQC DFN, all plots": 9.0,
+  "two drifts in one group|SaQC DFN, trial groups": 0.55,
+  "two drifts in one group|Single-series trend": 82.05
+ },
+ "rob_spike": {
+  "baseline|Hampel filter": {
+   "mean": 0.92,
+   "sd": 0.013,
+   "ci": [
+    0.914,
+    0.925
+   ]
+  },
+  "baseline|Proposed": {
+   "mean": 0.978,
+   "sd": 0.006,
+   "ci": [
+    0.975,
+    0.98
+   ]
+  },
+  "baseline|SaQC (range + offset)": {
+   "mean": 0.975,
+   "sd": 0.007,
+   "ci": [
+    0.972,
+    0.978
+   ]
+  },
+  "noise x2|Hampel filter": {
+   "mean": 0.86,
+   "sd": 0.014,
+   "ci": [
+    0.853,
+    0.866
+   ]
+  },
+  "noise x2|Proposed": {
+   "mean": 0.975,
+   "sd": 0.005,
+   "ci": [
+    0.973,
+    0.977
+   ]
+  },
+  "noise x2|SaQC (range + offset)": {
+   "mean": 0.972,
+   "sd": 0.008,
+   "ci": [
+    0.968,
+    0.975
+   ]
+  },
+  "spikes x3.3 (p = 0.01)|Hampel filter": {
+   "mean": 0.942,
+   "sd": 0.006,
+   "ci": [
+    0.939,
+    0.944
+   ]
+  },
+  "spikes x3.3 (p = 0.01)|Proposed": {
+   "mean": 0.99,
+   "sd": 0.002,
+   "ci": [
+    0.989,
+    0.991
+   ]
+  },
+  "spikes x3.3 (p = 0.01)|SaQC (range + offset)": {
+   "mean": 0.972,
+   "sd": 0.005,
+   "ci": [
+    0.97,
+    0.974
+   ]
+  }
+ },
+ "rob_norm": {
+  "baseline": {
+   "mean": 0.887,
+   "sd": 0.064,
+   "ci": [
+    0.859,
+    0.913
+   ]
+  },
+  "two drifts in one group": {
+   "mean": 0.869,
+   "sd": 0.09,
+   "ci": [
+    0.828,
+    0.906
+   ]
+  }
+ },
+ "e2": {
+  "DFN, no metadata|0.05": {
+   "event_recall": 0.017,
+   "f1": 0.006,
+   "delay": 14.0,
+   "offset": 0.7,
+   "fa": 5.15
+  },
+  "DFN, no metadata|0.1": {
+   "event_recall": 0.017,
+   "f1": 0.001,
+   "delay": 15.0,
+   "offset": 1.5,
+   "fa": 5.4
+  },
+  "DFN, no metadata|0.15": {
+   "event_recall": 0.0,
+   "f1": 0.0,
+   "delay": null,
+   "offset": null,
+   "fa": 6.0
+  },
+  "DFN, no metadata|0.2": {
+   "event_recall": 0.017,
+   "f1": 0.004,
+   "delay": 0.0,
+   "offset": 0.0,
+   "fa": 6.1
+  },
+  "DFN, no metadata|0.3": {
+   "event_recall": 0.033,
+   "f1": 0.011,
+   "delay": 0.0,
+   "offset": 0.0,
+   "fa": 12.45
+  },
+  "DFN, no metadata|0.4": {
+   "event_recall": 0.067,
+   "f1": 0.009,
+   "delay": 13.0,
+   "offset": 5.2,
+   "fa": 13.5
+  },
+  "DFN, soil x treatment|0.05": {
+   "event_recall": 0.317,
+   "f1": 0.218,
+   "delay": 9.42,
+   "offset": 0.47,
+   "fa": 0.5
+  },
+  "DFN, soil x treatment|0.1": {
+   "event_recall": 0.95,
+   "f1": 0.722,
+   "delay": 5.47,
+   "offset": 0.55,
+   "fa": 0.85
+  },
+  "DFN, soil x treatment|0.15": {
+   "event_recall": 0.967,
+   "f1": 0.824,
+   "delay": 3.1,
+   "offset": 0.46,
+   "fa": 0.95
+  },
+  "DFN, soil x treatment|0.2": {
+   "event_recall": 1.0,
+   "f1": 0.885,
+   "delay": 2.3,
+   "offset": 0.46,
+   "fa": 0.95
+  },
+  "DFN, soil x treatment|0.3": {
+   "event_recall": 1.0,
+   "f1": 0.872,
+   "delay": 2.17,
+   "offset": 0.65,
+   "fa": 1.35
+  },
+  "DFN, soil x treatment|0.4": {
+   "event_recall": 1.0,
+   "f1": 0.897,
+   "delay": 1.35,
+   "offset": 0.54,
+   "fa": 1.4
+  },
+  "DFN, treatment + soil normalisation|0.05": {
+   "event_recall": 0.183,
+   "f1": 0.12,
+   "delay": 10.75,
+   "offset": 0.54,
+   "fa": 0.1
+  },
+  "DFN, treatment + soil normalisation|0.1": {
+   "event_recall": 0.917,
+   "f1": 0.688,
+   "delay": 6.35,
+   "offset": 0.64,
+   "fa": 0.4
+  },
+  "DFN, treatment + soil normalisation|0.15": {
+   "event_recall": 1.0,
+   "f1": 0.839,
+   "delay": 3.7,
+   "offset": 0.55,
+   "fa": 0.5
+  },
+  "DFN, treatment + soil normalisation|0.2": {
+   "event_recall": 1.0,
+   "f1": 0.885,
+   "delay": 2.7,
+   "offset": 0.54,
+   "fa": 0.65
+  },
+  "DFN, treatment + soil normalisation|0.3": {
+   "event_recall": 1.0,
+   "f1": 0.917,
+   "delay": 1.9,
+   "offset": 0.57,
+   "fa": 1.05
+  },
+  "DFN, treatment + soil normalisation|0.4": {
+   "event_recall": 1.0,
+   "f1": 0.913,
+   "delay": 1.62,
+   "offset": 0.65,
+   "fa": 1.1
+  },
+  "Level shift, treatment + soil normalisation|0.05": {
+   "event_recall": 0.0,
+   "f1": 0.0,
+   "delay": null,
+   "offset": null,
+   "fa": 1.7
+  },
+  "Level shift, treatment + soil normalisation|0.1": {
+   "event_recall": 0.017,
+   "f1": 0.002,
+   "delay": 18.0,
+   "offset": 1.8,
+   "fa": 2.0
+  },
+  "Level shift, treatment + soil normalisation|0.15": {
+   "event_recall": 0.5,
+   "f1": 0.184,
+   "delay": 14.79,
+   "offset": 2.22,
+   "fa": 1.6
+  },
+  "Level shift, treatment + soil normalisation|0.2": {
+   "event_recall": 0.9,
+   "f1": 0.43,
+   "delay": 10.82,
+   "offset": 2.16,
+   "fa": 2.4
+  },
+  "Level shift, treatment + soil normalisation|0.3": {
+   "event_recall": 1.0,
+   "f1": 0.598,
+   "delay": 7.23,
+   "offset": 2.17,
+   "fa": 3.5
+  },
+  "Level shift, treatment + soil normalisation|0.4": {
+   "event_recall": 1.0,
+   "f1": 0.624,
+   "delay": 5.43,
+   "offset": 2.17,
+   "fa": 3.95
+  },
+  "Peer trend, soil x treatment|0.05": {
+   "event_recall": 0.033,
+   "f1": 0.014,
+   "delay": 12.5,
+   "offset": 0.62,
+   "fa": 1.95
+  },
+  "Peer trend, soil x treatment|0.1": {
+   "event_recall": 0.15,
+   "f1": 0.066,
+   "delay": 10.11,
+   "offset": 1.01,
+   "fa": 1.9
+  },
+  "Peer trend, soil x treatment|0.15": {
+   "event_recall": 0.683,
+   "f1": 0.47,
+   "delay": 3.79,
+   "offset": 0.57,
+   "fa": 2.05
+  },
+  "Peer trend, soil x treatment|0.2": {
+   "event_recall": 0.917,
+   "f1": 0.696,
+   "delay": 1.61,
+   "offset": 0.32,
+   "fa": 1.85
+  },
+  "Peer trend, soil x treatment|0.3": {
+   "event_recall": 0.917,
+   "f1": 0.719,
+   "delay": 1.43,
+   "offset": 0.43,
+   "fa": 2.1
+  },
+  "Peer trend, soil x treatment|0.4": {
+   "event_recall": 0.917,
+   "f1": 0.672,
+   "delay": 1.47,
+   "offset": 0.59,
+   "fa": 2.1
+  }
+ },
+ "e3": {
+  "DFN, no metadata|step 1 % vol.": {
+   "f1": {
+    "mean": 0.003,
+    "sd": 0.015,
+    "ci": [
+     0.0,
+     0.01
+    ]
+   },
+   "event_recall": 0.017,
+   "fa": 5.2,
+   "delay": 13.0
+  },
+  "DFN, no metadata|step 2 % vol.": {
+   "f1": {
+    "mean": 0.001,
+    "sd": 0.004,
+    "ci": [
+     0.0,
+     0.002
+    ]
+   },
+   "event_recall": 0.017,
+   "fa": 5.8,
+   "delay": 14.0
+  },
+  "DFN, no metadata|step 4 % vol.": {
+   "f1": {
+    "mean": 0.011,
+    "sd": 0.029,
+    "ci": [
+     0.0,
+     0.025
+    ]
+   },
+   "event_recall": 0.083,
+   "fa": 20.35,
+   "delay": 10.62
+  },
+  "DFN, no metadata|stuck probe": {
+   "f1": {
+    "mean": 0.005,
+    "sd": 0.024,
+    "ci": [
+     0.0,
+     0.016
+    ]
+   },
+   "event_recall": 0.017,
+   "fa": 5.7,
+   "delay": 5.0
+  },
+  "DFN, soil x treatment|step 1 % vol.": {
+   "f1": {
+    "mean": 0.889,
+    "sd": 0.1,
+    "ci": [
+     0.841,
+     0.925
+    ]
+   },
+   "event_recall": 0.967,
+   "fa": 0.45,
+   "delay": 0.82
+  },
+  "DFN, soil x treatment|step 2 % vol.": {
+   "f1": {
+    "mean": 0.894,
+    "sd": 0.177,
+    "ci": [
+     0.808,
+     0.959
+    ]
+   },
+   "event_recall": 0.933,
+   "fa": 0.85,
+   "delay": 0.3
+  },
+  "DFN, soil x treatment|step 4 % vol.": {
+   "f1": {
+    "mean": 0.936,
+    "sd": 0.095,
+    "ci": [
+     0.892,
+     0.97
+    ]
+   },
+   "event_recall": 0.983,
+   "fa": 0.95,
+   "delay": 0.08
+  },
+  "DFN, soil x treatment|stuck probe": {
+   "f1": {
+    "mean": 0.797,
+    "sd": 0.172,
+    "ci": [
+     0.719,
+     0.864
+    ]
+   },
+   "event_recall": 0.917,
+   "fa": 0.55,
+   "delay": 1.93
+  },
+  "DFN, treatment + soil normalisation|step 1 % vol.": {
+   "f1": {
+    "mean": 0.9,
+    "sd": 0.065,
+    "ci": [
+     0.871,
+     0.926
+    ]
+   },
+   "event_recall": 0.983,
+   "fa": 0.15,
+   "delay": 1.12
+  },
+  "DFN, treatment + soil normalisation|step 2 % vol.": {
+   "f1": {
+    "mean": 0.978,
+    "sd": 0.022,
+    "ci": [
+     0.968,
+     0.986
+    ]
+   },
+   "event_recall": 1.0,
+   "fa": 0.55,
+   "delay": 0.13
+  },
+  "DFN, treatment + soil normalisation|step 4 % vol.": {
+   "f1": {
+    "mean": 0.985,
+    "sd": 0.022,
+    "ci": [
+     0.975,
+     0.993
+    ]
+   },
+   "event_recall": 1.0,
+   "fa": 0.65,
+   "delay": 0.0
+  },
+  "DFN, treatment + soil normalisation|stuck probe": {
+   "f1": {
+    "mean": 0.797,
+    "sd": 0.169,
+    "ci": [
+     0.723,
+     0.865
+    ]
+   },
+   "event_recall": 0.883,
+   "fa": 0.25,
+   "delay": 1.98
+  },
+  "Level shift, treatment + soil normalisation|step 1 % vol.": {
+   "f1": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "event_recall": 0.0,
+   "fa": 1.8,
+   "delay": null
+  },
+  "Level shift, treatment + soil normalisation|step 2 % vol.": {
+   "f1": {
+    "mean": 0.145,
+    "sd": 0.091,
+    "ci": [
+     0.11,
+     0.187
+    ]
+   },
+   "event_recall": 0.65,
+   "fa": 3.4,
+   "delay": 3.84
+  },
+  "Level shift, treatment + soil normalisation|step 4 % vol.": {
+   "f1": {
+    "mean": 0.685,
+    "sd": 0.027,
+    "ci": [
+     0.674,
+     0.697
+    ]
+   },
+   "event_recall": 1.0,
+   "fa": 4.6,
+   "delay": 0.0
+  },
+  "Level shift, treatment + soil normalisation|stuck probe": {
+   "f1": {
+    "mean": 0.364,
+    "sd": 0.183,
+    "ci": [
+     0.287,
+     0.442
+    ]
+   },
+   "event_recall": 0.733,
+   "fa": 2.05,
+   "delay": 5.53
+  },
+  "Peer trend, soil x treatment|step 1 % vol.": {
+   "f1": {
+    "mean": 0.182,
+    "sd": 0.133,
+    "ci": [
+     0.126,
+     0.239
+    ]
+   },
+   "event_recall": 0.4,
+   "fa": 2.05,
+   "delay": 2.41
+  },
+  "Peer trend, soil x treatment|step 2 % vol.": {
+   "f1": {
+    "mean": 0.224,
+    "sd": 0.111,
+    "ci": [
+     0.176,
+     0.27
+    ]
+   },
+   "event_recall": 0.6,
+   "fa": 2.0,
+   "delay": 4.48
+  },
+  "Peer trend, soil x treatment|step 4 % vol.": {
+   "f1": {
+    "mean": 0.264,
+    "sd": 0.128,
+    "ci": [
+     0.211,
+     0.32
+    ]
+   },
+   "event_recall": 0.567,
+   "fa": 2.0,
+   "delay": 2.86
+  },
+  "Peer trend, soil x treatment|stuck probe": {
+   "f1": {
+    "mean": 0.088,
+    "sd": 0.097,
+    "ci": [
+     0.048,
+     0.131
+    ]
+   },
+   "event_recall": 0.233,
+   "fa": 2.1,
+   "delay": 5.27
+  }
+ },
+ "e4": {
+  "DFN, no metadata|2 blocks": {
+   "f1": {
+    "mean": 0.005,
+    "sd": 0.023,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "event_recall": 0.017,
+   "fa": 4.15,
+   "n_plots": 12
+  },
+  "DFN, no metadata|3 blocks": {
+   "f1": {
+    "mean": 0.026,
+    "sd": 0.019,
+    "ci": [
+     0.018,
+     0.035
+    ]
+   },
+   "event_recall": 0.533,
+   "fa": 33.5,
+   "n_plots": 18
+  },
+  "DFN, no metadata|4 blocks": {
+   "f1": {
+    "mean": 0.003,
+    "sd": 0.015,
+    "ci": [
+     0.0,
+     0.01
+    ]
+   },
+   "event_recall": 0.017,
+   "fa": 9.0,
+   "n_plots": 24
+  },
+  "DFN, soil x treatment|2 blocks": {
+   "f1": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "event_recall": 0.0,
+   "fa": 0.0,
+   "n_plots": 12
+  },
+  "DFN, soil x treatment|3 blocks": {
+   "f1": {
+    "mean": 0.577,
+    "sd": 0.235,
+    "ci": [
+     0.476,
+     0.674
+    ]
+   },
+   "event_recall": 0.55,
+   "fa": 0.6,
+   "n_plots": 18
+  },
+  "DFN, soil x treatment|4 blocks": {
+   "f1": {
+    "mean": 0.862,
+    "sd": 0.097,
+    "ci": [
+     0.817,
+     0.898
+    ]
+   },
+   "event_recall": 0.983,
+   "fa": 1.2,
+   "n_plots": 24
+  },
+  "DFN, treatment + soil normalisation|2 blocks": {
+   "f1": {
+    "mean": 0.856,
+    "sd": 0.091,
+    "ci": [
+     0.813,
+     0.891
+    ]
+   },
+   "event_recall": 1.0,
+   "fa": 1.0,
+   "n_plots": 12
+  },
+  "DFN, treatment + soil normalisation|3 blocks": {
+   "f1": {
+    "mean": 0.803,
+    "sd": 0.175,
+    "ci": [
+     0.726,
+     0.874
+    ]
+   },
+   "event_recall": 0.983,
+   "fa": 2.75,
+   "n_plots": 18
+  },
+  "DFN, treatment + soil normalisation|4 blocks": {
+   "f1": {
+    "mean": 0.899,
+    "sd": 0.044,
+    "ci": [
+     0.88,
+     0.917
+    ]
+   },
+   "event_recall": 0.983,
+   "fa": 0.85,
+   "n_plots": 24
+  },
+  "Level shift, treatment + soil normalisation|2 blocks": {
+   "f1": {
+    "mean": 0.528,
+    "sd": 0.083,
+    "ci": [
+     0.492,
+     0.562
+    ]
+   },
+   "event_recall": 0.9,
+   "fa": 3.5,
+   "n_plots": 12
+  },
+  "Level shift, treatment + soil normalisation|3 blocks": {
+   "f1": {
+    "mean": 0.534,
+    "sd": 0.081,
+    "ci": [
+     0.499,
+     0.567
+    ]
+   },
+   "event_recall": 0.917,
+   "fa": 3.05,
+   "n_plots": 18
+  },
+  "Level shift, treatment + soil normalisation|4 blocks": {
+   "f1": {
+    "mean": 0.525,
+    "sd": 0.085,
+    "ci": [
+     0.488,
+     0.561
+    ]
+   },
+   "event_recall": 0.9,
+   "fa": 3.55,
+   "n_plots": 24
+  },
+  "Peer trend, soil x treatment|2 blocks": {
+   "f1": {
+    "mean": 0.497,
+    "sd": 0.12,
+    "ci": [
+     0.444,
+     0.547
+    ]
+   },
+   "event_recall": 0.883,
+   "fa": 4.2,
+   "n_plots": 12
+  },
+  "Peer trend, soil x treatment|3 blocks": {
+   "f1": {
+    "mean": 0.56,
+    "sd": 0.194,
+    "ci": [
+     0.472,
+     0.639
+    ]
+   },
+   "event_recall": 0.833,
+   "fa": 2.6,
+   "n_plots": 18
+  },
+  "Peer trend, soil x treatment|4 blocks": {
+   "f1": {
+    "mean": 0.645,
+    "sd": 0.24,
+    "ci": [
+     0.542,
+     0.744
+    ]
+   },
+   "event_recall": 0.883,
+   "fa": 2.05,
+   "n_plots": 24
+  }
+ },
+ "e5": {
+  "0.0": {
+   "f1": {
+    "mean": 0.899,
+    "sd": 0.044,
+    "ci": [
+     0.88,
+     0.917
+    ]
+   },
+   "event_recall": 0.983,
+   "fa": 0.85
+  },
+  "1.0": {
+   "f1": {
+    "mean": 0.292,
+    "sd": 0.315,
+    "ci": [
+     0.215,
+     0.373
+    ]
+   },
+   "event_recall": 0.411,
+   "fa": 2.83
+  },
+  "2.0": {
+   "f1": {
+    "mean": 0.127,
+    "sd": 0.227,
+    "ci": [
+     0.073,
+     0.187
+    ]
+   },
+   "event_recall": 0.189,
+   "fa": 1.78
+  },
+  "3.0": {
+   "f1": {
+    "mean": 0.095,
+    "sd": 0.193,
+    "ci": [
+     0.051,
+     0.147
+    ]
+   },
+   "event_recall": 0.133,
+   "fa": 1.2
+  },
+  "4.0": {
+   "f1": {
+    "mean": 0.071,
+    "sd": 0.165,
+    "ci": [
+     0.033,
+     0.115
+    ]
+   },
+   "event_recall": 0.1,
+   "fa": 0.82
+  }
+ },
+ "e6": {
+  "clusters, Mar-Jun data (6)": {
+   "f1": {
+    "mean": 0.862,
+    "sd": 0.097,
+    "ci": [
+     0.816,
+     0.899
+    ]
+   },
+   "event_recall": 0.983,
+   "fa": 1.2,
+   "purity": 1.0,
+   "sizes": "[4, 4, 4, 4, 4, 4]"
+  },
+  "clusters, Nov-Feb data (3)": {
+   "f1": {
+    "mean": 0.068,
+    "sd": 0.039,
+    "ci": [
+     0.051,
+     0.084
+    ]
+   },
+   "event_recall": 0.45,
+   "fa": 20.85,
+   "purity": 0.377,
+   "sizes": "[1, 11, 12]"
+  },
+  "clusters, Nov-Feb data (6)": {
+   "f1": {
+    "mean": 0.037,
+    "sd": 0.037,
+    "ci": [
+     0.021,
+     0.053
+    ]
+   },
+   "event_recall": 0.233,
+   "fa": 16.65,
+   "purity": 0.508,
+   "sizes": "[1, 1, 1, 2, 9, 10]"
+  },
+  "clusters, whole season (3)": {
+   "f1": {
+    "mean": 0.212,
+    "sd": 0.077,
+    "ci": [
+     0.179,
+     0.245
+    ]
+   },
+   "event_recall": 0.75,
+   "fa": 12.25,
+   "purity": 0.5,
+   "sizes": "[4, 8, 12]"
+  },
+  "clusters, whole season (6)": {
+   "f1": {
+    "mean": 0.862,
+    "sd": 0.097,
+    "ci": [
+     0.815,
+     0.898
+    ]
+   },
+   "event_recall": 0.983,
+   "fa": 1.2,
+   "purity": 1.0,
+   "sizes": "[4, 4, 4, 4, 4, 4]"
+  }
+ },
+ "plaus": {
+  "t_mean": [
+   9.27,
+   0.18
+  ],
+  "t_max": [
+   14.57,
+   0.17
+  ],
+  "t_min": [
+   3.97,
+   0.24
+  ],
+  "rain": [
+   260.97,
+   62.57
+  ],
+  "y_full": [
+   6.95,
+   0.42
+  ],
+  "y_def": [
+   5.02,
+   0.64
+  ],
+  "y_rf": [
+   3.87,
+   0.65
+  ],
+  "drop": [
+   0.45,
+   0.08
+  ],
+  "anthesis_doy": [
+   129.96,
+   3.89
+  ],
+  "harvest_doy": [
+   171.24,
+   4.02
+  ],
+  "irr_full": [
+   175.0,
+   0.0
+  ],
+  "ctd_diff": [
+   2.29,
+   0.38
+  ],
+  "hi_full": [
+   0.45,
+   0.01
+  ]
+ },
+ "tests": [
+  {
+   "test": "spike: Proposed vs SaQC",
+   "mean_a": 0.978,
+   "mean_b": 0.976,
+   "p": 0.40909767150878906,
+   "p_holm": 0.40909767150878906
+  },
+  {
+   "test": "spike: Proposed vs Hampel",
+   "mean_a": 0.978,
+   "mean_b": 0.921,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "drift: SaQC DFN (soil x trt) vs peer trend",
+   "mean_a": 0.862,
+   "mean_b": 0.645,
+   "p": 0.0005855560302734375,
+   "p_holm": 0.0029277801513671875
+  },
+  {
+   "test": "E1 SaQC DFN: trt+norm vs none",
+   "mean_a": 0.899,
+   "mean_b": 0.003,
+   "p": 8.844915021211901e-05,
+   "p_holm": 0.0005306949012727141
+  },
+  {
+   "test": "E1 SaQC DFN: soil x trt vs none",
+   "mean_a": 0.862,
+   "mean_b": 0.003,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E1 Peer trend: trt+norm vs none",
+   "mean_a": 0.658,
+   "mean_b": 0.07,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E1 Peer trend: soil x trt vs none",
+   "mean_a": 0.645,
+   "mean_b": 0.07,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E1 Level shift: trt+norm vs none",
+   "mean_a": 0.525,
+   "mean_b": 0.043,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E1 Level shift: soil x trt vs none",
+   "mean_a": 0.496,
+   "mean_b": 0.043,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E1 trt+norm: DFN vs peer trend",
+   "mean_a": 0.899,
+   "mean_b": 0.658,
+   "p": 0.0005855560302734375,
+   "p_holm": 0.0029277801513671875
+  },
+  {
+   "test": "E1 trt+norm: DFN vs level shift",
+   "mean_a": 0.899,
+   "mean_b": 0.525,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E1 DFN: trt+norm vs soil x trt",
+   "mean_a": 0.899,
+   "mean_b": 0.862,
+   "p": 0.04642067762004228,
+   "p_holm": 0.09284135524008456
+  },
+  {
+   "test": "E3 step 1 % vol.: DFN trt+norm vs peer trend",
+   "mean_a": 0.9,
+   "mean_b": 0.182,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E3 stuck probe: DFN trt+norm vs peer trend",
+   "mean_a": 0.797,
+   "mean_b": 0.088,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E4 2 blocks: DFN trt+norm vs DFN soil x trt",
+   "mean_a": 0.856,
+   "mean_b": 0.0,
+   "p": 1.9073486328125e-06,
+   "p_holm": 3.0517578125e-05
+  },
+  {
+   "test": "E4 3 blocks: DFN trt+norm vs DFN soil x trt",
+   "mean_a": 0.803,
+   "mean_b": 0.577,
+   "p": 0.004290837434630414,
+   "p_holm": 0.012872512303891241
+  }
+ ]
+}
