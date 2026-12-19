@@ -1,0 +1,401 @@
+seed,fault,config,day_precision,day_recall,day_f1,event_recall,false_alarms,delay
+101,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8979591836734694,0.9462365591397849,1.0,0,1.3333333333333333
+101,step 1 % vol.,"DFN, soil x treatment",0.8627450980392157,0.8979591836734694,0.8799999999999999,1.0,1,1.3333333333333333
+101,step 1 % vol.,"Peer trend, soil x treatment",1.0,0.061224489795918366,0.11538461538461538,0.3333333333333333,0,0.0
+101,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,0,
+101,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,16,
+101,step 2 % vol.,"DFN, treatment + soil normalisation",0.972972972972973,0.972972972972973,0.972972972972973,1.0,1,0.0
+101,step 2 % vol.,"DFN, soil x treatment",0.8181818181818182,0.972972972972973,0.8888888888888891,1.0,2,0.0
+101,step 2 % vol.,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+101,step 2 % vol.,"Level shift, treatment + soil normalisation",0.3333333333333333,0.13513513513513514,0.1923076923076923,0.3333333333333333,2,2.0
+101,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,16,
+101,step 4 % vol.,"DFN, treatment + soil normalisation",0.9622641509433962,1.0,0.9807692307692307,1.0,2,0.0
+101,step 4 % vol.,"DFN, soil x treatment",0.85,1.0,0.9189189189189189,1.0,3,0.0
+101,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.23529411764705882,0.38095238095238093,0.6666666666666666,0,8.5
+101,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5487804878048781,0.8823529411764706,0.6766917293233083,1.0,3,0.0
+101,step 4 % vol.,"DFN, no metadata",0.06319702602230483,0.3333333333333333,0.10625,0.6666666666666666,26,6.5
+101,stuck probe,"DFN, treatment + soil normalisation",0.9574468085106383,0.8653846153846154,0.9090909090909091,1.0,1,2.3333333333333335
+101,stuck probe,"DFN, soil x treatment",0.9583333333333334,0.8846153846153846,0.9199999999999999,1.0,1,2.0
+101,stuck probe,"Peer trend, soil x treatment",1.0,0.17307692307692307,0.29508196721311475,0.6666666666666666,0,6.0
+101,stuck probe,"Level shift, treatment + soil normalisation",0.6065573770491803,0.7115384615384616,0.654867256637168,1.0,2,3.6666666666666665
+101,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,27,
+102,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.9285714285714286,0.962962962962963,1.0,0,1.3333333333333333
+102,step 1 % vol.,"DFN, soil x treatment",0.7878787878787878,0.9285714285714286,0.8524590163934426,1.0,2,1.3333333333333333
+102,step 1 % vol.,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,1,
+102,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,3,
+102,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+102,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+102,step 2 % vol.,"DFN, soil x treatment",0.86,1.0,0.924731182795699,1.0,1,0.0
+102,step 2 % vol.,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,1,
+102,step 2 % vol.,"Level shift, treatment + soil normalisation",0.16666666666666666,0.023255813953488372,0.04081632653061224,0.3333333333333333,5,2.0
+102,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,16,
+102,step 4 % vol.,"DFN, treatment + soil normalisation",0.9555555555555556,1.0,0.9772727272727273,1.0,1,0.0
+102,step 4 % vol.,"DFN, soil x treatment",0.8269230769230769,1.0,0.9052631578947368,1.0,2,0.0
+102,step 4 % vol.,"Peer trend, soil x treatment",0.36363636363636365,0.09302325581395349,0.14814814814814814,0.3333333333333333,1,13.0
+102,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5119047619047619,1.0,0.6771653543307087,1.0,6,0.0
+102,step 4 % vol.,"DFN, no metadata",0.03333333333333333,0.16279069767441862,0.05533596837944664,0.3333333333333333,29,4.0
+102,stuck probe,"DFN, treatment + soil normalisation",0.9714285714285714,0.918918918918919,0.9444444444444445,1.0,1,1.0
+102,stuck probe,"DFN, soil x treatment",0.8095238095238095,0.918918918918919,0.860759493670886,1.0,2,1.0
+102,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,1,
+102,stuck probe,"Level shift, treatment + soil normalisation",0.5882352941176471,0.5405405405405406,0.5633802816901409,1.0,3,2.0
+102,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+103,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.82,0.9010989010989011,1.0,0,0.0
+103,step 1 % vol.,"DFN, soil x treatment",1.0,0.94,0.9690721649484536,1.0,0,0.0
+103,step 1 % vol.,"Peer trend, soil x treatment",0.18604651162790697,0.16,0.17204301075268816,0.3333333333333333,5,0.0
+103,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,3,
+103,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+103,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9811320754716981,0.9904761904761905,1.0,0,0.0
+103,step 2 % vol.,"DFN, soil x treatment",1.0,0.9811320754716981,0.9904761904761905,1.0,0,0.0
+103,step 2 % vol.,"Peer trend, soil x treatment",0.2222222222222222,0.18867924528301888,0.20408163265306123,0.6666666666666666,5,6.5
+103,step 2 % vol.,"Level shift, treatment + soil normalisation",0.4,0.11320754716981132,0.17647058823529413,0.6666666666666666,5,2.0
+103,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+103,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+103,step 4 % vol.,"DFN, soil x treatment",1.0,1.0,1.0,1.0,0,0.0
+103,step 4 % vol.,"Peer trend, soil x treatment",0.18604651162790697,0.17391304347826086,0.17977528089887643,0.3333333333333333,5,0.0
+103,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5,0.9782608695652174,0.661764705882353,1.0,6,0.0
+103,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,22,
+103,stuck probe,"DFN, treatment + soil normalisation",1.0,0.875,0.9333333333333333,1.0,0,1.3333333333333333
+103,stuck probe,"DFN, soil x treatment",1.0,0.9583333333333334,0.9787234042553191,1.0,0,0.0
+103,stuck probe,"Peer trend, soil x treatment",0.20454545454545456,0.1875,0.19565217391304346,0.6666666666666666,5,6.5
+103,stuck probe,"Level shift, treatment + soil normalisation",0.4166666666666667,0.10416666666666667,0.16666666666666669,0.3333333333333333,3,1.0
+103,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+104,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8333333333333334,0.9090909090909091,1.0,0,2.0
+104,step 1 % vol.,"DFN, soil x treatment",1.0,0.9166666666666666,0.9565217391304348,1.0,0,0.6666666666666666
+104,step 1 % vol.,"Peer trend, soil x treatment",1.0,0.10416666666666667,0.18867924528301885,0.3333333333333333,0,0.0
+104,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,1,
+104,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+104,step 2 % vol.,"DFN, treatment + soil normalisation",0.9791666666666666,0.9591836734693877,0.9690721649484536,1.0,1,0.3333333333333333
+104,step 2 % vol.,"DFN, soil x treatment",0.9791666666666666,0.9591836734693877,0.9690721649484536,1.0,1,0.3333333333333333
+104,step 2 % vol.,"Peer trend, soil x treatment",1.0,0.32653061224489793,0.4923076923076923,1.0,0,5.0
+104,step 2 % vol.,"Level shift, treatment + soil normalisation",0.3333333333333333,0.02040816326530612,0.03846153846153846,0.3333333333333333,2,7.0
+104,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+104,step 4 % vol.,"DFN, treatment + soil normalisation",0.96,1.0,0.9795918367346939,1.0,1,0.0
+104,step 4 % vol.,"DFN, soil x treatment",0.96,1.0,0.9795918367346939,1.0,1,0.0
+104,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.16666666666666666,0.2857142857142857,0.6666666666666666,0,5.5
+104,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5176470588235295,0.9166666666666666,0.6616541353383459,1.0,5,0.0
+104,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,26,
+104,stuck probe,"DFN, treatment + soil normalisation",1.0,0.68,0.8095238095238095,1.0,0,5.333333333333333
+104,stuck probe,"DFN, soil x treatment",1.0,0.68,0.8095238095238095,1.0,0,5.333333333333333
+104,stuck probe,"Peer trend, soil x treatment",1.0,0.06,0.11320754716981131,0.3333333333333333,0,15.0
+104,stuck probe,"Level shift, treatment + soil normalisation",0.8888888888888888,0.32,0.47058823529411764,0.6666666666666666,1,6.0
+104,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+105,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8048780487804879,0.8918918918918919,1.0,0,0.6666666666666666
+105,step 1 % vol.,"DFN, soil x treatment",0.8372093023255814,0.8780487804878049,0.8571428571428572,1.0,1,0.6666666666666666
+105,step 1 % vol.,"Peer trend, soil x treatment",1.0,0.24390243902439024,0.39215686274509803,0.6666666666666666,0,0.0
+105,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,0,
+105,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+105,step 2 % vol.,"DFN, treatment + soil normalisation",0.9482758620689655,1.0,0.9734513274336283,1.0,3,0.0
+105,step 2 % vol.,"DFN, soil x treatment",0.8461538461538461,1.0,0.9166666666666666,1.0,4,0.0
+105,step 2 % vol.,"Peer trend, soil x treatment",1.0,0.14545454545454545,0.25396825396825395,0.6666666666666666,0,8.0
+105,step 2 % vol.,"Level shift, treatment + soil normalisation",0.6333333333333333,0.34545454545454546,0.4470588235294118,1.0,1,5.666666666666667
+105,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+105,step 4 % vol.,"DFN, treatment + soil normalisation",0.9583333333333334,1.0,0.9787234042553191,1.0,2,0.0
+105,step 4 % vol.,"DFN, soil x treatment",0.8363636363636363,1.0,0.9108910891089108,1.0,3,0.0
+105,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.17391304347826086,0.29629629629629634,0.3333333333333333,0,0.0
+105,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5487804878048781,0.9782608695652174,0.7031250000000001,1.0,3,0.0
+105,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,18,
+105,stuck probe,"DFN, treatment + soil normalisation",1.0,0.7068965517241379,0.8282828282828283,1.0,0,3.6666666666666665
+105,stuck probe,"DFN, soil x treatment",0.8541666666666666,0.7068965517241379,0.7735849056603773,1.0,1,3.6666666666666665
+105,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+105,stuck probe,"Level shift, treatment + soil normalisation",1.0,0.1206896551724138,0.21538461538461542,0.6666666666666666,0,8.5
+105,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+106,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8723404255319149,0.9318181818181819,1.0,0,1.3333333333333333
+106,step 1 % vol.,"DFN, soil x treatment",0.8627450980392157,0.9361702127659575,0.8979591836734694,1.0,1,0.3333333333333333
+106,step 1 % vol.,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+106,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,0,
+106,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+106,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+106,step 2 % vol.,"DFN, soil x treatment",0.8833333333333333,1.0,0.9380530973451328,1.0,1,0.0
+106,step 2 % vol.,"Peer trend, soil x treatment",1.0,0.1320754716981132,0.23333333333333334,0.6666666666666666,0,9.0
+106,step 2 % vol.,"Level shift, treatment + soil normalisation",0.5,0.07547169811320754,0.13114754098360656,1.0,3,4.333333333333333
+106,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+106,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+106,step 4 % vol.,"DFN, soil x treatment",0.8813559322033898,1.0,0.936936936936937,1.0,1,0.0
+106,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.38461538461538464,0.5555555555555556,1.0,0,0.0
+106,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5617977528089888,0.9615384615384616,0.7092198581560284,1.0,3,0.0
+106,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.3333333333333333,19,19.0
+106,stuck probe,"DFN, treatment + soil normalisation",1.0,0.5510204081632653,0.7105263157894737,0.6666666666666666,0,1.0
+106,stuck probe,"DFN, soil x treatment",0.7083333333333334,0.6938775510204082,0.7010309278350516,1.0,2,2.6666666666666665
+106,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+106,stuck probe,"Level shift, treatment + soil normalisation",0.6052631578947368,0.46938775510204084,0.5287356321839081,0.6666666666666666,3,3.0
+106,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+107,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.9387755102040817,0.968421052631579,1.0,0,1.0
+107,step 1 % vol.,"DFN, soil x treatment",1.0,0.9387755102040817,0.968421052631579,1.0,0,1.0
+107,step 1 % vol.,"Peer trend, soil x treatment",0.16,0.08163265306122448,0.10810810810810809,0.3333333333333333,3,16.0
+107,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,0,
+107,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+107,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+107,step 2 % vol.,"DFN, soil x treatment",1.0,1.0,1.0,1.0,0,0.0
+107,step 2 % vol.,"Peer trend, soil x treatment",0.3225806451612903,0.2631578947368421,0.2898550724637681,1.0,3,6.666666666666667
+107,step 2 % vol.,"Level shift, treatment + soil normalisation",1.0,0.10526315789473684,0.1904761904761905,0.3333333333333333,0,2.0
+107,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+107,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+107,step 4 % vol.,"DFN, soil x treatment",1.0,1.0,1.0,1.0,0,0.0
+107,step 4 % vol.,"Peer trend, soil x treatment",0.36363636363636365,0.26666666666666666,0.30769230769230765,1.0,3,5.666666666666667
+107,step 4 % vol.,"Level shift, treatment + soil normalisation",0.6119402985074627,0.9111111111111111,0.7321428571428571,1.0,2,0.0
+107,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,22,
+107,stuck probe,"DFN, treatment + soil normalisation",1.0,0.9298245614035088,0.9636363636363636,1.0,0,1.3333333333333333
+107,stuck probe,"DFN, soil x treatment",1.0,0.9824561403508771,0.9911504424778761,1.0,0,0.3333333333333333
+107,stuck probe,"Peer trend, soil x treatment",0.27586206896551724,0.14035087719298245,0.18604651162790697,0.6666666666666666,3,8.5
+107,stuck probe,"Level shift, treatment + soil normalisation",0.5333333333333333,0.42105263157894735,0.47058823529411764,0.6666666666666666,2,3.5
+107,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+108,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.7555555555555555,0.8607594936708861,1.0,0,2.0
+108,step 1 % vol.,"DFN, soil x treatment",1.0,0.8444444444444444,0.9156626506024096,1.0,0,0.6666666666666666
+108,step 1 % vol.,"Peer trend, soil x treatment",0.2222222222222222,0.17777777777777778,0.19753086419753085,0.3333333333333333,4,0.0
+108,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,0,
+108,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+108,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9523809523809523,0.975609756097561,1.0,0,0.3333333333333333
+108,step 2 % vol.,"DFN, soil x treatment",1.0,0.9523809523809523,0.975609756097561,1.0,0,0.3333333333333333
+108,step 2 % vol.,"Peer trend, soil x treatment",0.3,0.2857142857142857,0.2926829268292683,0.6666666666666666,4,4.0
+108,step 2 % vol.,"Level shift, treatment + soil normalisation",0.5,0.023809523809523808,0.04545454545454545,0.3333333333333333,1,0.0
+108,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+108,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+108,step 4 % vol.,"DFN, soil x treatment",1.0,1.0,1.0,1.0,0,0.0
+108,step 4 % vol.,"Peer trend, soil x treatment",0.34375,0.2972972972972973,0.3188405797101449,0.6666666666666666,3,5.0
+108,step 4 % vol.,"Level shift, treatment + soil normalisation",0.578125,1.0,0.7326732673267327,1.0,3,0.0
+108,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+108,stuck probe,"DFN, treatment + soil normalisation",1.0,0.74,0.8505747126436781,1.0,0,3.0
+108,stuck probe,"DFN, soil x treatment",1.0,0.74,0.8505747126436781,1.0,0,3.0
+108,stuck probe,"Peer trend, soil x treatment",0.0967741935483871,0.06,0.07407407407407407,0.3333333333333333,4,0.0
+108,stuck probe,"Level shift, treatment + soil normalisation",0.64,0.32,0.4266666666666667,1.0,1,7.333333333333333
+108,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+109,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8666666666666667,0.9285714285714286,1.0,0,1.0
+109,step 1 % vol.,"DFN, soil x treatment",1.0,0.8666666666666667,0.9285714285714286,1.0,0,1.0
+109,step 1 % vol.,"Peer trend, soil x treatment",0.125,0.08888888888888889,0.10389610389610389,0.3333333333333333,4,6.0
+109,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,2,
+109,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+109,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9821428571428571,0.9909909909909909,1.0,0,0.3333333333333333
+109,step 2 % vol.,"DFN, soil x treatment",1.0,0.35714285714285715,0.5263157894736842,0.3333333333333333,0,0.0
+109,step 2 % vol.,"Peer trend, soil x treatment",0.36363636363636365,0.21428571428571427,0.2696629213483146,0.6666666666666666,3,0.0
+109,step 2 % vol.,"Level shift, treatment + soil normalisation",0.42857142857142855,0.05357142857142857,0.09523809523809523,0.6666666666666666,4,5.0
+109,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+109,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+109,step 4 % vol.,"DFN, soil x treatment",1.0,0.6571428571428571,0.7931034482758621,1.0,0,1.6666666666666667
+109,step 4 % vol.,"Peer trend, soil x treatment",0.2,0.2,0.20000000000000004,0.3333333333333333,4,0.0
+109,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5737704918032787,1.0,0.7291666666666666,1.0,4,0.0
+109,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+109,stuck probe,"DFN, treatment + soil normalisation",1.0,0.7435897435897436,0.8529411764705882,0.6666666666666666,0,0.0
+109,stuck probe,"DFN, soil x treatment",1.0,0.8974358974358975,0.945945945945946,1.0,0,0.0
+109,stuck probe,"Peer trend, soil x treatment",0.24324324324324326,0.23076923076923078,0.23684210526315788,0.3333333333333333,4,0.0
+109,stuck probe,"Level shift, treatment + soil normalisation",0.4827586206896552,0.358974358974359,0.4117647058823529,0.6666666666666666,3,7.0
+109,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+110,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8095238095238095,0.8947368421052632,1.0,0,1.6666666666666667
+110,step 1 % vol.,"DFN, soil x treatment",1.0,0.8095238095238095,0.8947368421052632,1.0,0,1.6666666666666667
+110,step 1 % vol.,"Peer trend, soil x treatment",0.65,0.30952380952380953,0.41935483870967744,0.6666666666666666,1,5.5
+110,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,0,
+110,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+110,step 2 % vol.,"DFN, treatment + soil normalisation",0.9464285714285714,1.0,0.9724770642201834,1.0,3,0.0
+110,step 2 % vol.,"DFN, soil x treatment",0.9464285714285714,1.0,0.9724770642201834,1.0,3,0.0
+110,step 2 % vol.,"Peer trend, soil x treatment",1.0,0.07547169811320754,0.14035087719298245,0.3333333333333333,0,16.0
+110,step 2 % vol.,"Level shift, treatment + soil normalisation",1.0,0.07547169811320754,0.14035087719298245,0.6666666666666666,0,3.0
+110,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+110,step 4 % vol.,"DFN, treatment + soil normalisation",0.9636363636363636,1.0,0.9814814814814815,1.0,1,0.0
+110,step 4 % vol.,"DFN, soil x treatment",0.9636363636363636,1.0,0.9814814814814815,1.0,1,0.0
+110,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.22641509433962265,0.36923076923076925,1.0,0,0.0
+110,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5517241379310345,0.9056603773584906,0.6857142857142857,1.0,3,0.0
+110,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,22,
+110,stuck probe,"DFN, treatment + soil normalisation",1.0,0.9767441860465116,0.988235294117647,1.0,0,0.3333333333333333
+110,stuck probe,"DFN, soil x treatment",1.0,0.9767441860465116,0.988235294117647,1.0,0,0.3333333333333333
+110,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+110,stuck probe,"Level shift, treatment + soil normalisation",0.6904761904761905,0.6744186046511628,0.6823529411764705,1.0,1,3.3333333333333335
+110,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+111,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8648648648648649,0.927536231884058,1.0,0,0.6666666666666666
+111,step 1 % vol.,"DFN, soil x treatment",1.0,0.8648648648648649,0.927536231884058,1.0,0,0.6666666666666666
+111,step 1 % vol.,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,1,
+111,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,2,
+111,step 1 % vol.,"DFN, no metadata",0.08333333333333333,0.05405405405405406,0.06557377049180328,0.3333333333333333,4,13.0
+111,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9230769230769231,0.9600000000000001,1.0,0,0.0
+111,step 2 % vol.,"DFN, soil x treatment",0.9743589743589743,0.9743589743589743,0.9743589743589743,1.0,1,0.0
+111,step 2 % vol.,"Peer trend, soil x treatment",0.5333333333333333,0.20512820512820512,0.2962962962962963,0.6666666666666666,1,3.0
+111,step 2 % vol.,"Level shift, treatment + soil normalisation",0.6,0.07692307692307693,0.13636363636363635,0.6666666666666666,2,1.5
+111,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+111,step 4 % vol.,"DFN, treatment + soil normalisation",0.9814814814814815,1.0,0.9906542056074767,1.0,1,0.0
+111,step 4 % vol.,"DFN, soil x treatment",0.9814814814814815,1.0,0.9906542056074767,1.0,1,0.0
+111,step 4 % vol.,"Peer trend, soil x treatment",0.5625,0.16981132075471697,0.2608695652173913,0.6666666666666666,1,0.0
+111,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5421686746987951,0.8490566037735849,0.6617647058823528,1.0,4,0.0
+111,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,26,
+111,stuck probe,"DFN, treatment + soil normalisation",1.0,0.43478260869565216,0.6060606060606061,1.0,0,8.666666666666666
+111,stuck probe,"DFN, soil x treatment",1.0,0.43478260869565216,0.6060606060606061,1.0,0,8.666666666666666
+111,stuck probe,"Peer trend, soil x treatment",0.36363636363636365,0.08695652173913043,0.14035087719298245,0.3333333333333333,1,6.0
+111,stuck probe,"Level shift, treatment + soil normalisation",0.75,0.06521739130434782,0.12,0.6666666666666666,1,9.0
+111,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+112,step 1 % vol.,"DFN, treatment + soil normalisation",0.7543859649122807,1.0,0.86,1.0,2,0.0
+112,step 1 % vol.,"DFN, soil x treatment",0.671875,1.0,0.8037383177570093,1.0,3,0.0
+112,step 1 % vol.,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+112,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,8,
+112,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+112,step 2 % vol.,"DFN, treatment + soil normalisation",0.8409090909090909,1.0,0.9135802469135803,1.0,1,0.0
+112,step 2 % vol.,"DFN, soil x treatment",0.4166666666666667,0.2702702702702703,0.3278688524590164,0.3333333333333333,2,0.0
+112,step 2 % vol.,"Peer trend, soil x treatment",1.0,0.10810810810810811,0.1951219512195122,0.3333333333333333,0,0.0
+112,step 2 % vol.,"Level shift, treatment + soil normalisation",0.1,0.10810810810810811,0.1038961038961039,0.6666666666666666,9,2.5
+112,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+112,step 4 % vol.,"DFN, treatment + soil normalisation",0.84,1.0,0.9130434782608696,1.0,2,0.0
+112,step 4 % vol.,"DFN, soil x treatment",0.7368421052631579,1.0,0.8484848484848484,1.0,3,0.0
+112,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.09523809523809523,0.17391304347826084,0.3333333333333333,0,0.0
+112,step 4 % vol.,"Level shift, treatment + soil normalisation",0.46153846153846156,1.0,0.631578947368421,1.0,10,0.0
+112,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,22,
+112,stuck probe,"DFN, treatment + soil normalisation",0.8,0.5714285714285714,0.6666666666666666,0.6666666666666666,1,0.0
+112,stuck probe,"DFN, soil x treatment",0.6666666666666666,0.5714285714285714,0.6153846153846153,0.6666666666666666,2,0.0
+112,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+112,stuck probe,"Level shift, treatment + soil normalisation",0.5,0.22448979591836735,0.30985915492957744,0.6666666666666666,7,1.5
+112,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+113,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8679245283018868,0.9292929292929293,1.0,0,2.0
+113,step 1 % vol.,"DFN, soil x treatment",1.0,0.9433962264150944,0.970873786407767,1.0,0,0.6666666666666666
+113,step 1 % vol.,"Peer trend, soil x treatment",0.10526315789473684,0.07547169811320754,0.08791208791208792,0.3333333333333333,4,0.0
+113,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,5,
+113,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,12,
+113,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9333333333333333,0.9655172413793104,1.0,0,1.0
+113,step 2 % vol.,"DFN, soil x treatment",1.0,0.9777777777777777,0.9887640449438202,1.0,0,0.3333333333333333
+113,step 2 % vol.,"Peer trend, soil x treatment",0.2765957446808511,0.28888888888888886,0.2826086956521739,0.6666666666666666,4,0.0
+113,step 2 % vol.,"Level shift, treatment + soil normalisation",0.36363636363636365,0.08888888888888889,0.14285714285714285,0.6666666666666666,6,5.0
+113,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,12,
+113,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+113,step 4 % vol.,"DFN, soil x treatment",1.0,0.4418604651162791,0.6129032258064516,0.6666666666666666,0,0.0
+113,step 4 % vol.,"Peer trend, soil x treatment",0.125,0.09302325581395349,0.10666666666666666,0.3333333333333333,4,0.0
+113,step 4 % vol.,"Level shift, treatment + soil normalisation",0.4883720930232558,0.9767441860465116,0.6511627906976744,1.0,8,0.0
+113,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,12,
+113,stuck probe,"DFN, treatment + soil normalisation",1.0,0.8163265306122449,0.898876404494382,1.0,0,1.0
+113,stuck probe,"DFN, soil x treatment",1.0,0.8163265306122449,0.898876404494382,1.0,0,1.0
+113,stuck probe,"Peer trend, soil x treatment",0.19607843137254902,0.20408163265306123,0.2,0.3333333333333333,5,0.0
+113,stuck probe,"Level shift, treatment + soil normalisation",0.625,0.20408163265306123,0.3076923076923077,0.6666666666666666,5,3.0
+113,stuck probe,"DFN, no metadata",0.08333333333333333,0.14285714285714285,0.10526315789473685,0.3333333333333333,11,5.0
+114,step 1 % vol.,"DFN, treatment + soil normalisation",0.8541666666666666,0.8367346938775511,0.845360824742268,1.0,1,1.6666666666666667
+114,step 1 % vol.,"DFN, soil x treatment",0.8541666666666666,0.8367346938775511,0.845360824742268,1.0,1,1.6666666666666667
+114,step 1 % vol.,"Peer trend, soil x treatment",0.2222222222222222,0.2857142857142857,0.25,0.6666666666666666,7,0.0
+114,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,2,
+114,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+114,step 2 % vol.,"DFN, treatment + soil normalisation",0.8833333333333333,1.0,0.9380530973451328,1.0,1,0.0
+114,step 2 % vol.,"DFN, soil x treatment",1.0,0.8679245283018868,0.9292929292929293,1.0,0,0.0
+114,step 2 % vol.,"Peer trend, soil x treatment",0.15151515151515152,0.18867924528301888,0.1680672268907563,0.6666666666666666,8,0.0
+114,step 2 % vol.,"Level shift, treatment + soil normalisation",0.6,0.05660377358490566,0.10344827586206896,0.6666666666666666,2,2.5
+114,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+114,step 4 % vol.,"DFN, treatment + soil normalisation",0.890625,1.0,0.9421487603305785,1.0,1,0.0
+114,step 4 % vol.,"DFN, soil x treatment",0.890625,1.0,0.9421487603305785,1.0,1,0.0
+114,step 4 % vol.,"Peer trend, soil x treatment",0.05970149253731343,0.07017543859649122,0.06451612903225805,0.3333333333333333,9,0.0
+114,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5543478260869565,0.8947368421052632,0.6845637583892618,1.0,5,0.0
+114,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,15,
+114,stuck probe,"DFN, treatment + soil normalisation",0.8292682926829268,0.5964912280701754,0.6938775510204082,1.0,1,0.6666666666666666
+114,stuck probe,"DFN, soil x treatment",0.8541666666666666,0.7192982456140351,0.7809523809523811,1.0,1,0.6666666666666666
+114,stuck probe,"Peer trend, soil x treatment",0.05084745762711865,0.05263157894736842,0.05172413793103449,0.3333333333333333,8,0.0
+114,stuck probe,"Level shift, treatment + soil normalisation",0.9444444444444444,0.2982456140350877,0.45333333333333325,1.0,1,2.3333333333333335
+114,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+115,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.5636363636363636,0.7209302325581396,1.0,0,1.3333333333333333
+115,step 1 % vol.,"DFN, soil x treatment",1.0,0.8181818181818182,0.9,1.0,0,1.3333333333333333
+115,step 1 % vol.,"Peer trend, soil x treatment",1.0,0.09090909090909091,0.16666666666666669,0.3333333333333333,0,0.0
+115,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,2,
+115,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+115,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9814814814814815,0.9906542056074767,1.0,0,0.0
+115,step 2 % vol.,"DFN, soil x treatment",1.0,0.5185185185185185,0.6829268292682926,1.0,0,4.333333333333333
+115,step 2 % vol.,"Peer trend, soil x treatment",0.46153846153846156,0.1111111111111111,0.17910447761194032,0.6666666666666666,1,8.5
+115,step 2 % vol.,"Level shift, treatment + soil normalisation",0.5714285714285714,0.14814814814814814,0.23529411764705882,1.0,5,5.333333333333333
+115,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+115,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+115,step 4 % vol.,"DFN, soil x treatment",1.0,1.0,1.0,1.0,0,0.0
+115,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.17391304347826086,0.29629629629629634,0.6666666666666666,0,4.5
+115,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5348837209302325,1.0,0.6969696969696969,1.0,4,0.0
+115,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,11,
+115,stuck probe,"DFN, treatment + soil normalisation",1.0,0.7368421052631579,0.8484848484848484,1.0,0,2.6666666666666665
+115,stuck probe,"DFN, soil x treatment",1.0,0.7368421052631579,0.8484848484848484,1.0,0,2.6666666666666665
+115,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+115,stuck probe,"Level shift, treatment + soil normalisation",0.8571428571428571,0.10526315789473684,0.1875,1.0,1,7.333333333333333
+115,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,0,
+116,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8301886792452831,0.9072164948453608,1.0,0,1.0
+116,step 1 % vol.,"DFN, soil x treatment",1.0,0.9433962264150944,0.970873786407767,1.0,0,0.0
+116,step 1 % vol.,"Peer trend, soil x treatment",1.0,0.1509433962264151,0.26229508196721313,0.6666666666666666,0,7.5
+116,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,4,
+116,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+116,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9791666666666666,0.9894736842105264,1.0,0,0.3333333333333333
+116,step 2 % vol.,"DFN, soil x treatment",1.0,0.9791666666666666,0.9894736842105264,1.0,0,0.3333333333333333
+116,step 2 % vol.,"Peer trend, soil x treatment",1.0,0.14583333333333334,0.2545454545454546,0.6666666666666666,0,0.0
+116,step 2 % vol.,"Level shift, treatment + soil normalisation",0.15384615384615385,0.041666666666666664,0.06557377049180328,1.0,7,8.0
+116,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+116,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+116,step 4 % vol.,"DFN, soil x treatment",1.0,1.0,1.0,1.0,0,0.0
+116,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.20512820512820512,0.3404255319148936,0.3333333333333333,0,0.0
+116,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5342465753424658,1.0,0.6964285714285715,1.0,6,0.0
+116,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,15,
+116,stuck probe,"DFN, treatment + soil normalisation",1.0,0.8571428571428571,0.923076923076923,1.0,0,2.6666666666666665
+116,stuck probe,"DFN, soil x treatment",1.0,0.8571428571428571,0.923076923076923,1.0,0,2.6666666666666665
+116,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,0,
+116,stuck probe,"Level shift, treatment + soil normalisation",0.5531914893617021,0.4642857142857143,0.5048543689320388,1.0,5,6.333333333333333
+116,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+117,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.631578947368421,0.7741935483870968,0.6666666666666666,0,1.0
+117,step 1 % vol.,"DFN, soil x treatment",1.0,0.8947368421052632,0.9444444444444444,1.0,0,1.3333333333333333
+117,step 1 % vol.,"Peer trend, soil x treatment",0.5333333333333333,0.21052631578947367,0.3018867924528302,0.6666666666666666,1,3.5
+117,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,1,
+117,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,12,
+117,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9767441860465116,0.988235294117647,1.0,0,0.0
+117,step 2 % vol.,"DFN, soil x treatment",1.0,0.9767441860465116,0.988235294117647,1.0,0,0.0
+117,step 2 % vol.,"Peer trend, soil x treatment",0.5333333333333333,0.18604651162790697,0.27586206896551724,0.6666666666666666,1,0.0
+117,step 2 % vol.,"Level shift, treatment + soil normalisation",0.42857142857142855,0.06976744186046512,0.12,0.6666666666666666,4,3.5
+117,step 2 % vol.,"DFN, no metadata",0.0125,0.023255813953488372,0.016260162601626018,0.3333333333333333,12,14.0
+117,step 4 % vol.,"DFN, treatment + soil normalisation",0.9607843137254902,1.0,0.98,1.0,1,0.0
+117,step 4 % vol.,"DFN, soil x treatment",0.9607843137254902,1.0,0.98,1.0,1,0.0
+117,step 4 % vol.,"Peer trend, soil x treatment",0.36363636363636365,0.08163265306122448,0.13333333333333333,0.3333333333333333,1,15.0
+117,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5402298850574713,0.9591836734693877,0.6911764705882353,1.0,4,0.0
+117,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,46,
+117,stuck probe,"DFN, treatment + soil normalisation",1.0,0.6181818181818182,0.7640449438202247,1.0,0,3.0
+117,stuck probe,"DFN, soil x treatment",1.0,0.6181818181818182,0.7640449438202247,1.0,0,3.0
+117,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,1,
+117,stuck probe,"Level shift, treatment + soil normalisation",0.8,0.07272727272727272,0.13333333333333333,0.3333333333333333,1,9.0
+117,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,12,
+118,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.9047619047619048,0.9500000000000001,1.0,0,1.0
+118,step 1 % vol.,"DFN, soil x treatment",1.0,0.9047619047619048,0.9500000000000001,1.0,0,1.0
+118,step 1 % vol.,"Peer trend, soil x treatment",0.631578947368421,0.2857142857142857,0.39344262295081966,0.6666666666666666,1,0.0
+118,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,2,
+118,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+118,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+118,step 2 % vol.,"DFN, soil x treatment",1.0,1.0,1.0,1.0,0,0.0
+118,step 2 % vol.,"Peer trend, soil x treatment",0.5,0.14285714285714285,0.22222222222222224,0.3333333333333333,1,0.0
+118,step 2 % vol.,"Level shift, treatment + soil normalisation",0.75,0.12244897959183673,0.21052631578947364,0.6666666666666666,2,3.0
+118,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+118,step 4 % vol.,"DFN, treatment + soil normalisation",0.9615384615384616,1.0,0.9803921568627451,1.0,1,0.0
+118,step 4 % vol.,"DFN, soil x treatment",0.9615384615384616,1.0,0.9803921568627451,1.0,1,0.0
+118,step 4 % vol.,"Peer trend, soil x treatment",0.6666666666666666,0.28,0.3943661971830986,1.0,1,0.0
+118,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5287356321839081,0.92,0.6715328467153285,1.0,5,0.0
+118,step 4 % vol.,"DFN, no metadata",0.038834951456310676,0.16,0.06249999999999999,0.3333333333333333,19,13.0
+118,stuck probe,"DFN, treatment + soil normalisation",1.0,0.26,0.41269841269841273,0.3333333333333333,0,1.0
+118,stuck probe,"DFN, soil x treatment",1.0,0.26,0.41269841269841273,0.3333333333333333,0,1.0
+118,stuck probe,"Peer trend, soil x treatment",0.0,0.0,0.0,0.0,1,
+118,stuck probe,"Level shift, treatment + soil normalisation",0.5,0.02,0.038461538461538464,0.3333333333333333,1,19.0
+118,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,8,
+119,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.9821428571428571,0.9909909909909909,1.0,0,0.3333333333333333
+119,step 1 % vol.,"DFN, soil x treatment",1.0,0.35714285714285715,0.5263157894736842,0.3333333333333333,0,0.0
+119,step 1 % vol.,"Peer trend, soil x treatment",0.5333333333333333,0.14285714285714285,0.22535211267605632,0.3333333333333333,1,0.0
+119,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,0,
+119,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+119,step 2 % vol.,"DFN, treatment + soil normalisation",1.0,0.9411764705882353,0.9696969696969697,1.0,0,0.3333333333333333
+119,step 2 % vol.,"DFN, soil x treatment",1.0,0.9411764705882353,0.9696969696969697,1.0,0,0.3333333333333333
+119,step 2 % vol.,"Peer trend, soil x treatment",1.0,0.19607843137254902,0.3278688524590164,1.0,0,5.0
+119,step 2 % vol.,"Level shift, treatment + soil normalisation",0.3,0.058823529411764705,0.09836065573770492,0.6666666666666666,1,10.5
+119,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+119,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+119,step 4 % vol.,"DFN, soil x treatment",1.0,1.0,1.0,1.0,0,0.0
+119,step 4 % vol.,"Peer trend, soil x treatment",1.0,0.25,0.4,0.6666666666666666,0,0.0
+119,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5365853658536586,0.9166666666666666,0.676923076923077,1.0,3,0.0
+119,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,15,
+119,stuck probe,"DFN, treatment + soil normalisation",1.0,0.2564102564102564,0.4081632653061224,0.3333333333333333,0,0.0
+119,stuck probe,"DFN, soil x treatment",1.0,0.2564102564102564,0.4081632653061224,0.3333333333333333,0,0.0
+119,stuck probe,"Peer trend, soil x treatment",1.0,0.07692307692307693,0.14285714285714288,0.3333333333333333,0,16.0
+119,stuck probe,"Level shift, treatment + soil normalisation",1.0,0.23076923076923078,0.375,0.3333333333333333,0,1.0
+119,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+120,step 1 % vol.,"DFN, treatment + soil normalisation",1.0,0.8301886792452831,0.9072164948453608,1.0,0,1.0
+120,step 1 % vol.,"DFN, soil x treatment",1.0,0.6981132075471698,0.8222222222222222,1.0,0,1.0
+120,step 1 % vol.,"Peer trend, soil x treatment",0.21621621621621623,0.3018867924528302,0.2519685039370079,1.0,8,0.0
+120,step 1 % vol.,"Level shift, treatment + soil normalisation",0.0,0.0,0.0,0.0,1,
+120,step 1 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+120,step 2 % vol.,"DFN, treatment + soil normalisation",0.9803921568627451,1.0,0.99009900990099,1.0,1,0.0
+120,step 2 % vol.,"DFN, soil x treatment",0.8620689655172413,1.0,0.9259259259259259,1.0,2,0.0
+120,step 2 % vol.,"Peer trend, soil x treatment",0.09375,0.12,0.10526315789473684,0.6666666666666666,8,9.0
+120,step 2 % vol.,"Level shift, treatment + soil normalisation",0.46153846153846156,0.12,0.19047619047619047,0.6666666666666666,7,2.0
+120,step 2 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,4,
+120,step 4 % vol.,"DFN, treatment + soil normalisation",1.0,1.0,1.0,1.0,0,0.0
+120,step 4 % vol.,"DFN, soil x treatment",0.8679245283018868,1.0,0.9292929292929293,1.0,1,0.0
+120,step 4 % vol.,"Peer trend, soil x treatment",0.06451612903225806,0.08695652173913043,0.07407407407407407,0.3333333333333333,8,0.0
+120,step 4 % vol.,"Level shift, treatment + soil normalisation",0.5238095238095238,0.9565217391304348,0.6769230769230768,1.0,5,0.0
+120,step 4 % vol.,"DFN, no metadata",0.0,0.0,0.0,0.0,26,
+120,stuck probe,"DFN, treatment + soil normalisation",0.972972972972973,0.9,0.935064935064935,1.0,1,0.6666666666666666
+120,stuck probe,"DFN, soil x treatment",0.8181818181818182,0.9,0.8571428571428572,1.0,2,0.6666666666666666
+120,stuck probe,"Peer trend, soil x treatment",0.09722222222222222,0.175,0.125,0.3333333333333333,9,0.0
+120,stuck probe,"Level shift, treatment + soil normalisation",1.0,0.15,0.2608695652173913,1.0,0,6.666666666666667
+120,stuck probe,"DFN, no metadata",0.0,0.0,0.0,0.0,4,

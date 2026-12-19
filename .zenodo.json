@@ -1,0 +1,13 @@
+{
+  "title": "WheatDT: trial-aware digital twin and sensor quality-control benchmark for wheat field trials",
+  "upload_type": "software",
+  "description": "Reference implementation of a trial-aware digital twin for replicated wheat field trials, with a synthetic crop-soil generator, labelled sensor faults and the quality-control benchmark of the Applied Sciences article (extended version of ECICE 2026 paper T260178).",
+  "creators": [
+    {"name": "Lim, Dai Hwan", "affiliation": "SmartFarm AI Data Laboratory, Hoseo University", "orcid": "0000-0002-0749-7983"},
+    {"name": "Baslam, Marouane", "affiliation": "GrowSmart B.V."},
+    {"name": "Hwang, HyunHo", "affiliation": "Department of Defense Convergence Technology, Hanyang Cyber University"}
+  ],
+  "license": "MIT",
+  "keywords": ["digital twin", "field trial", "sensor quality control", "drift detection", "soil moisture", "wheat"],
+  "version": "1.3.0"
+}
