@@ -1,6 +1,8 @@
 # WheatDT — Wheat Field-Trial Digital Twin
 
-Reference implementation of a trial-aware digital twin for wheat field trials (Hoseo University, SmartFarm AI Data Laboratory; Korea–EU Horizon Europe precision-agriculture project). Version 1.1.2.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25390055.svg)](https://doi.org/10.5281/zenodo.25390055)
+
+Reference implementation of a trial-aware digital twin for wheat field trials (Hoseo University, SmartFarm AI Data Laboratory; supported by the International Cooperation Infrastructure Development Program of the Ministry of Science and ICT, Republic of Korea, Project No. 2026-0225-01). Version 1.3.0.
 
 All data in `data/` and all model training data are **synthetic**, produced by the platform's own crop–soil generator. Accuracy figures verify the pipeline; they are not agronomic validation.
 
@@ -10,7 +12,63 @@ python -m wheatdt run --data data --out dashboard.html   # open dashboard.html i
 ```
 
 | Folder | Contents |
-|---|---|
+|
+## Reproducing the benchmark (ECICE 2026 and Applied Sciences)
+
+```bash
+pip install -r requirements.txt scipy
+export WHEATDT_BENCH=/path/to/bench            # where the synthetic seasons are written
+python benchmark/make_seasons.py              # 25 fault-free seasons: tuning 1-5, test 101-120 (~10 s each)
+cd benchmark
+python bench.py                               # spike and drift benchmark -> tuning_results.csv, tuned_params.json, test_results.csv
+python bench2.py A && python bench2.py B && python bench2.py C   # plausibility, grouping, robustness
+python bench3.py E1tune && python bench3.py E1 # metadata ablation for three detectors (re-tuned per level)
+python bench3.py E2 && python bench3.py E3 && python bench3.py E4 && python bench3.py E5 && python bench3.py E6
+python bench4.py R1 && python bench4.py R3 && python bench4.py R4 && python bench4.py R5 && python bench4.py R6
+python bench4.py R2 && python bench4.py R7 baseline "probe offset SD 1% vol." "probe offset SD 2% vol." \
+    "plot soil FC/WP SD 1% vol." "plot soil FC/WP SD 2% vol." "unequal FC-WP (20 vs 16% vol.)" "plot effect SD 10%"
+python summarize3.py                          # means, bootstrap 95% CIs, Wilcoxon tests with Holm correction -> summary3.json
+python fig_j1_arch.py && python fig_journal.py # figures of the journal version
+python -m pytest -q ..                         # smoke tests
+```
+
+| Script | Analysis | Output |
+|---|---|---|
+| `bench.py` | Spike and drift detectors, tuned on seeds 1-5, tested on 101-120 | `test_results.csv` |
+| `bench2.py` | Plausibility (A), peer-group construction (B), robustness (C) | `plausibility.csv`, `grouping_*.csv`, `robustness_results.csv` |
+| `bench3.py E1` | Metadata ablation for SaQC drift-from-norm, peer-trend rule, peer-residual level shift | `e1_101_120.csv`, `e1_params.json` |
+| `bench3.py E2` | Drift rate 0.05-0.40 % vol./day: event recall, delay, offset at detection | `e2_101_120.csv` |
+| `bench3.py E3` | Step offsets (1, 2, 4 % vol.) and frozen probes | `e3_101_120.csv` |
+| `bench3.py E4` | 2, 3 and 4 blocks | `e4_101_120.csv` |
+| `bench3.py E5` | Errors in stored field capacity and wilting point | `e5_101_120.csv` |
+| `bench3.py E6` | Peer groups from hierarchical clustering instead of the design | `e6_101_120.csv` |
+| `bench4.py R1` | Tolerance vs. strict scoring, retrospective vs. online (causal) flags, detection delay | `r1_101_120.csv` |
+| `bench4.py R2` | Generator scenarios with the parameters of the main benchmark | `r2_101_120.csv` |
+| `bench4.py R3` | Small errors (0.25-1 % vol.) in stored FC and WP | `r3_101_120.csv` |
+| `bench4.py R4` | Forward clustering (March data, evaluation April-June) | `r4_101_120.csv` |
+| `bench4.py R5` | Stuck-value check for frozen probes | `r5_stuck.csv` |
+| `bench4.py R6` | Online drift-rate sweep, strict scoring | `r6_101_120.csv` |
+| `bench4.py R7` | Generator scenarios, every detector re-tuned per scenario | `r7_*.csv`, `r7_summary.csv` |
+
+Scenario seasons for R2/R7 are generated next to `$WHEATDT_BENCH` with the generator's environment variables:
+
+```bash
+WDT_PLOT_SOIL_SD=1 WHEATDT_BENCH=${WHEATDT_BENCH}_soilsd1 python make_seasons.py
+WDT_PLOT_SOIL_SD=2 WHEATDT_BENCH=${WHEATDT_BENCH}_soilsd2 python make_seasons.py
+WDT_SOIL_HYD='{"clay loam": [38, 18], "loam": [28, 12]}' WHEATDT_BENCH=${WHEATDT_BENCH}_unequal python make_seasons.py
+WDT_PLOT_RE_SD=0.10 WHEATDT_BENCH=${WHEATDT_BENCH}_plotre python make_seasons.py
+```
+Probe offsets are added after generation (no separate seasons). With no variables set the generator output is unchanged.
+
+Re-running the conference benchmark with this code (`test_results_rerun.csv`) reproduces the spike and drift-from-norm results exactly.
+The peer-trend rule and the single-series trend differ in 3 and 8 of 20 seasons because their |r| > 0.85 condition is sensitive
+to the numerical library; mean F1 of the peer-trend rule is 0.645 instead of 0.650. The article uses the re-run values.
+`tests/test_benchmark.py` checks seed 101 against `test_results.csv`.
+Main findings: drift F1 of SaQC drift-from-norm 0.003 without design metadata, 0.862 with soil × treatment groups and
+0.899 with soil-normalised treatment groups; with two replicates only the normalised groups work (0.856 vs 0.000);
+errors of 1 % vol. in the stored soil parameters reduce the normalised variant to 0.292.
+
+---|---|
 | `wheatdt/` | Platform package (ingest, metadata, QC, indicators, forecasting, twin, dashboard) |
 | `models/` | Trained forecast models + `model_report.json` |
 | `data/` | Demo synthetic season (seed 42); `data/_truth/` holds the generator's ground truth |
